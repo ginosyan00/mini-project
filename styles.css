@@ -8,7 +8,7 @@
 :root {
     /* Enhanced Color Palette */
     --primary-color: #8B4513;
-    --primary-light: #A0522D;
+    --primary-light: #A0522D;   
     --primary-dark: #654321;
     --secondary-color: #D2691E;
     --accent-color: #CD853F;
@@ -97,7 +97,7 @@ body {
     top: 100%;
     left: 0;
     background: #fff;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 4px 12px rgba(0, 5, 0, 0.15);
     border-radius: 8px;
     padding: 0.5rem 0;
     min-width: 150px;
@@ -106,7 +106,7 @@ body {
     transform: translateY(-10px);
     transition: all 0.3s ease;
     list-style: none;
-}
+} mngjy 
 
 .dropdown:hover .dropdown-menu {
     opacity: 1;
